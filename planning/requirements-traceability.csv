@@ -1,0 +1,14 @@
+Requirement ID,Stakeholder Need,Architecture Element,Verification Method,Verification Case,Status
+UADP-FUN-001,STK-001,Content Ingestion,Test,TBD,Proposed
+UADP-FUN-002,STK-002,Display Model,Test,TBD,Proposed
+UADP-FUN-003,STK-002,Geometry and Display Engine,Demonstration,TBD,Proposed
+UADP-FUN-004,STK-004,Visual Processing and Geometry,Demonstration,TBD,Proposed
+UADP-FUN-010,STK-005,Fleet Registry,Test,TBD,Proposed
+UADP-FUN-011,STK-006,Capability Model,Test,TBD,Proposed
+UADP-FUN-020,STK-005,Spatial Allocator,Test,TBD,Proposed
+UADP-FUN-021,STK-009,Display Engine and Allocator,Test,TBD,Proposed
+UADP-FUN-022,STK-007,Fleet Manager,Demonstration,TBD,Proposed
+UADP-FUN-023,STK-008,Fleet Manager,Test,TBD,Proposed
+UADP-FUN-030,STK-010,Simulation Backend,Test,TBD,Proposed
+UADP-FUN-040,STK-011,Safety Supervisor,Test,TBD,Proposed
+UADP-NFR-001,STK-005,Architecture,Inspection,Architecture review,Proposed
