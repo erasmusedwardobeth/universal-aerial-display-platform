@@ -1,0 +1,27 @@
+name: Documentation checks
+
+on:
+  push:
+    branches: [dev, main]
+  pull_request:
+    branches: [dev, main]
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required project documents
+        run: |
+          set -eu
+          for file in \
+            README.md \
+            docs/01-project-management/project-charter.md \
+            docs/02-stakeholder-needs/stakeholder-needs.md \
+            docs/03-requirements/system-requirements-specification.md \
+            docs/04-concept-of-operations/conops.md \
+            docs/05-architecture/architecture-overview.md \
+            docs/07-verification-validation/vv-strategy.md \
+            docs/08-safety-risk/initial-risk-register.md; do
+            test -s "$file"
+          done
